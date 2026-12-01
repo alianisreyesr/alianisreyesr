@@ -27,7 +27,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
 
 <table>
   <tr>
-    <td align="center" width="25%"><h3>10</h3><sub>Live demos &amp; engineering repos</sub></td>
+    <td align="center" width="25%"><h3>10 / 5</h3><sub>10 live demos · 5 full-stack (Vercel + Render)</sub></td>
     <td align="center" width="25%"><h3>CI/CD</h3><sub>GitHub Actions · CodeQL · Docker</sub></td>
     <td align="center" width="25%"><h3>Full-Stack</h3><sub>FastAPI · React · TypeScript</sub></td>
     <td align="center" width="25%"><h3>GxP &amp; AI</h3><sub>Regulated systems &amp; AI evaluation</sub></td>
@@ -71,7 +71,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
         </p>
       </div>
       <p><b>Proves:</b> secure workflow and validation engineering. Controlled transitions, role-aware approvals, JSON Schema, and immutable UTC activity history.</p>
-      <p><b>Architecture:</b> FastAPI · React · TypeScript · SQLite · Docker</p>
+      <p><b>Architecture:</b> FastAPI · React · TypeScript · SQLite · Render · Vercel</p>
       <div align="center">
         <a href="https://gxp-change-control.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/gxp-change-control"><b>Repository</b></a>
@@ -109,7 +109,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
         <p><img src="https://img.shields.io/badge/Release-v1.1.0-2E7D32?style=flat-square" alt="Release v1.1.0" /></p>
       </div>
       <p>Computer System Validation tracking with Requirements Traceability Matrices, IQ/OQ/PQ execution patterns, deviation logs, and a 21 CFR Part 11-aligned audit trail.</p>
-      <p><b>Stack:</b> FastAPI · React · SQLite · Docker · Nginx</p>
+      <p><b>Stack:</b> FastAPI · React · SQLite · Render · Vercel</p>
       <div align="center">
         <a href="https://csv-evidence-tracker.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/csv-evidence-tracker"><b>Repository</b></a>
@@ -133,7 +133,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
         <p><img src="https://img.shields.io/badge/Release-v1.0.0-0A66C2?style=flat-square" alt="Release v1.0.0" /></p>
       </div>
       <p>Risk-based Computer Software Assurance planning system aligned with FDA CSA guidance, risk classification, and unscripted testing strategies.</p>
-      <p><b>Stack:</b> Python · FastAPI · React · SQLite · Docker</p>
+      <p><b>Stack:</b> Python · FastAPI · React · SQLite · Render · Vercel</p>
       <div align="center">
         <a href="https://csa-assurance-planner.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/csa-assurance-planner"><b>Repository</b></a>
@@ -185,7 +185,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
         <p><img src="https://img.shields.io/badge/Release-v1.0.0-0A66C2?style=flat-square" alt="Release v1.0.0" /></p>
       </div>
       <p>Security operations platform that ingests JSON, CSV, auth, web and firewall logs, applies deterministic detection and explainable 0–100 risk scoring with MITRE ATT&amp;CK mapping, and uses AI only for bounded, validated analyst summaries.</p>
-      <p><b>Stack:</b> Python · FastAPI · React 19 · PostgreSQL · Docker</p>
+      <p><b>Stack:</b> Python · FastAPI · React 19 · PostgreSQL · Render · Vercel</p>
       <div align="center">
         <a href="https://ai-security-analyst.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/ai-security-analyst"><b>Repository</b></a>
