@@ -3,6 +3,7 @@
 <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/profile-header.svg" width="100%" alt="Alianis Reyes Reyes — Data, AI and Quality Systems Engineer" />
 
 <p align="center">
+  <a href="https://alianisreyesr.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio_Hub-10_Demos-0284c7?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Portfolio Hub" /></a>
   <a href="https://www.linkedin.com/in/alianis-reyes-reyes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/alianisreyesr?tab=repositories"><img src="https://img.shields.io/badge/Repositories-12192f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://github.com/users/alianisreyesr/projects/3"><img src="https://img.shields.io/badge/Portfolio_Roadmap-2E7D32?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Project Roadmap" /></a>
@@ -14,7 +15,7 @@
   <img src="https://img.shields.io/badge/Focus-Data%2C_AI_%26_Quality_Systems-2E7D32?style=flat-square" alt="Focus" />
 </p>
 
-[Flagship Projects](#flagship-projects) · [Supporting Projects](#supporting-projects) · [Engineering Pillars](#engineering-pillars) · [Technology](#technology) · [Quality Principles](#validation--assurance-principles)
+[**Live Portfolio Hub**](https://alianisreyesr.github.io/) · [Flagship Projects](#flagship-projects) · [Supporting Projects](#supporting-projects) · [Engineering Pillars](#engineering-pillars) · [Technology](#technology) · [Quality Principles](#validation--assurance-principles)
 
 </div>
 
@@ -26,7 +27,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
 
 <table>
   <tr>
-    <td align="center" width="25%"><h3>10</h3><sub>Public engineering repos</sub></td>
+    <td align="center" width="25%"><h3>10</h3><sub>Live demos &amp; engineering repos</sub></td>
     <td align="center" width="25%"><h3>CI/CD</h3><sub>GitHub Actions · CodeQL · Docker</sub></td>
     <td align="center" width="25%"><h3>Full-Stack</h3><sub>FastAPI · React · TypeScript</sub></td>
     <td align="center" width="25%"><h3>GxP &amp; AI</h3><sub>Regulated systems &amp; AI evaluation</sub></td>
@@ -190,8 +191,30 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
         <a href="https://github.com/alianisreyesr/ai-security-analyst"><b>Repository</b></a>
       </div>
     </td>
-    <td width="33%" valign="top"></td>
-    <td width="33%" valign="top"></td>
+    <td width="33%" valign="top">
+      <div align="center">
+        <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0284c7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg> <a href="https://alianisreyesr.github.io/">Live Portfolio Hub</a></h3>
+        <p><img src="https://img.shields.io/badge/Demos-10_Live_Apps-0284c7?style=flat-square" alt="10 Live Apps" /></p>
+      </div>
+      <p>Interactive web directory indexing all 10 live systems with category filters, search, UI previews, engineering signals, and direct demo/case-study launchers.</p>
+      <p><b>Highlights:</b> GxP/CSV · AI Eval · SecOps · Data Ops</p>
+      <div align="center">
+        <a href="https://alianisreyesr.github.io/"><b>Open Hub →</b></a> ·
+        <a href="https://github.com/alianisreyesr/alianisreyesr.github.io"><b>Repository</b></a>
+      </div>
+    </td>
+    <td width="33%" valign="top">
+      <div align="center">
+        <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 8v8"/><path d="M12 8v5"/><path d="M16 8v10"/></svg> <a href="https://github.com/users/alianisreyesr/projects/3">Engineering Hardening Board</a></h3>
+        <p><img src="https://img.shields.io/badge/Project_%233-Active_Audit-2E7D32?style=flat-square" alt="Project #3 Active Audit" /></p>
+      </div>
+      <p>Public engineering roadmap tracking CI/CD checks, CodeQL SAST gates, Dependabot hygiene, tagged releases, README visual refreshes, and live deployments.</p>
+      <p><b>Highlights:</b> Issues · PRs · CI Gates · Releases</p>
+      <div align="center">
+        <a href="https://github.com/users/alianisreyesr/projects/3"><b>View Board →</b></a> ·
+        <a href="https://github.com/alianisreyesr?tab=repositories"><b>All Repos</b></a>
+      </div>
+    </td>
   </tr>
 </table>
 
@@ -293,6 +316,6 @@ I am strengthening the flagship systems around production database migrations, r
 
 Puerto Rico · Python · SQL · FastAPI · Regulated-systems quality
 
-Engineering notes and project write-ups on [LinkedIn](https://www.linkedin.com/in/alianis-reyes-reyes/recent-activity/all/) · [Digital portfolio](https://poplme.co/hash/aJvjFE0Z/1/es) · [All repositories](https://github.com/alianisreyesr?tab=repositories)
+Engineering notes and project write-ups on [LinkedIn](https://www.linkedin.com/in/alianis-reyes-reyes/recent-activity/all/) · [Live Portfolio Hub](https://alianisreyesr.github.io/) · [Digital portfolio](https://poplme.co/hash/aJvjFE0Z/1/es) · [All repositories](https://github.com/alianisreyesr?tab=repositories)
 
 </div>
