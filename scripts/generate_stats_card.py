@@ -431,19 +431,19 @@ def render_svg(user: dict, repos: list[dict], lang_rows: list[dict]) -> str:
     portfolio_repos = sum(1 for r in non_fork if "portfolio" in (r.get("topics") or []))
     generated_on = datetime.now(timezone.utc).strftime("%b %d, %Y")
 
-    width, height = 480, 200
+    width, height = 480, 228
     bar_x, bar_w = 190, 250
     row_h = 24
     rows_svg = []
     for i, row in enumerate(lang_rows[:5]):
-        y = 78 + i * row_h
+        y = 92 + i * row_h
         color = SVG_LANG_COLORS.get(row["name"], SVG_FALLBACK_COLORS[i % len(SVG_FALLBACK_COLORS)])
         filled = max(2, round(bar_w * row["pct"] / 100))
         rows_svg.append(f"""
-  <text x="20" y="{y + 5}" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">{esc(row['name'])}</text>
-  <rect x="{bar_x}" y="{y - 6}" width="{bar_w}" height="8" rx="4" fill="#ECE9DF" />
+  <text x="20" y="{y + 5}" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">{esc(row['name'])}</text>
+  <rect x="{bar_x}" y="{y - 6}" width="{bar_w}" height="8" rx="4" fill="#21262D" />
   <rect x="{bar_x}" y="{y - 6}" width="{filled}" height="8" rx="4" fill="{color}" />
-  <text x="{bar_x + bar_w + 10}" y="{y + 5}" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">{row['pct']}%</text>""")
+  <text x="{bar_x + bar_w + 10}" y="{y + 5}" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">{row['pct']}%</text>""")
 
     stats = [
         (str(user.get("public_repos", 0)), "Public repos"),
@@ -455,15 +455,15 @@ def render_svg(user: dict, repos: list[dict], lang_rows: list[dict]) -> str:
     for i, (value, label) in enumerate(stats):
         x = 20 + i * stat_w
         stats_svg.append(f"""
-  <text x="{x}" y="46" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#10202E">{esc(value)}</text>
-  <text x="{x}" y="62" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#93A0AC">{esc(label.upper())}</text>""")
+  <text x="{x}" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">{esc(value)}</text>
+  <text x="{x}" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">{esc(label.upper())}</text>""")
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-label="GitHub stats for @{esc(user['login'])}">
-  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="#FFFFFF" stroke="#E3DFD3" />
-  <line x1="0" y1="70" x2="{width}" y2="70" stroke="#E3DFD3" />
+  <rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="14" fill="#0D1117" stroke="#30363D" />
+  <line x1="0" y1="72" x2="{width}" y2="72" stroke="#21262D" />
   {"".join(stats_svg)}
   {"".join(rows_svg)}
-  <text x="20" y="{height - 14}" font-family="IBM Plex Mono, monospace" font-size="10" fill="#93A0AC">Live snapshot · {generated_on}</text>
+  <text x="20" y="{height - 14}" font-family="IBM Plex Mono, monospace" font-size="10" fill="#8B949E">Live snapshot · {generated_on}</text>
 </svg>
 """
 

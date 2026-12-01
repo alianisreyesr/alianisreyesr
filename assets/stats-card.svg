@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="GitHub stats for @alianisreyesr">
-  <rect x="0.5" y="0.5" width="479" height="199" rx="14" fill="#FFFFFF" stroke="#E3DFD3" />
-  <line x1="0" y1="70" x2="480" y2="70" stroke="#E3DFD3" />
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="228" viewBox="0 0 480 228" role="img" aria-label="GitHub stats for @alianisreyesr">
+  <rect x="0.5" y="0.5" width="479" height="227" rx="14" fill="#0D1117" stroke="#30363D" />
+  <line x1="0" y1="72" x2="480" y2="72" stroke="#21262D" />
   
-  <text x="20" y="46" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#10202E">13</text>
-  <text x="20" y="62" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#93A0AC">PUBLIC REPOS</text>
-  <text x="170" y="46" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#10202E">10</text>
-  <text x="170" y="62" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#93A0AC">PORTFOLIO SYSTEMS</text>
-  <text x="320" y="46" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#10202E">1</text>
-  <text x="320" y="62" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#93A0AC">FOLLOWERS</text>
+  <text x="20" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">12</text>
+  <text x="20" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">PUBLIC REPOS</text>
+  <text x="170" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">12</text>
+  <text x="170" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">PORTFOLIO SYSTEMS</text>
+  <text x="320" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">1</text>
+  <text x="320" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">FOLLOWERS</text>
   
-  <text x="20" y="83" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">Python</text>
-  <rect x="190" y="72" width="250" height="8" rx="4" fill="#ECE9DF" />
-  <rect x="190" y="72" width="195" height="8" rx="4" fill="#1F7A4D" />
-  <text x="450" y="83" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">78%</text>
-  <text x="20" y="107" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">TypeScript</text>
-  <rect x="190" y="96" width="250" height="8" rx="4" fill="#ECE9DF" />
-  <rect x="190" y="96" width="32" height="8" rx="4" fill="#3E7BD6" />
-  <text x="450" y="107" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">13%</text>
-  <text x="20" y="131" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">JavaScript</text>
-  <rect x="190" y="120" width="250" height="8" rx="4" fill="#ECE9DF" />
-  <rect x="190" y="120" width="12" height="8" rx="4" fill="#0A66C2" />
-  <text x="450" y="131" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">5%</text>
-  <text x="20" y="155" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">CSS</text>
-  <rect x="190" y="144" width="250" height="8" rx="4" fill="#ECE9DF" />
-  <rect x="190" y="144" width="5" height="8" rx="4" fill="#7C6FE0" />
-  <text x="450" y="155" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">2%</text>
-  <text x="20" y="179" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">Dockerfile</text>
-  <rect x="190" y="168" width="250" height="8" rx="4" fill="#ECE9DF" />
-  <rect x="190" y="168" width="2" height="8" rx="4" fill="#4C9AC9" />
-  <text x="450" y="179" font-family="IBM Plex Mono, monospace" font-size="12" fill="#5B6B7C">1%</text>
-  <text x="20" y="186" font-family="IBM Plex Mono, monospace" font-size="10" fill="#93A0AC">Live snapshot · Nov 30, 2026</text>
+  <text x="20" y="97" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">Python</text>
+  <rect x="190" y="86" width="250" height="8" rx="4" fill="#21262D" />
+  <rect x="190" y="86" width="185" height="8" rx="4" fill="#1F7A4D" />
+  <text x="450" y="97" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">74%</text>
+  <text x="20" y="121" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">TypeScript</text>
+  <rect x="190" y="110" width="250" height="8" rx="4" fill="#21262D" />
+  <rect x="190" y="110" width="38" height="8" rx="4" fill="#3E7BD6" />
+  <text x="450" y="121" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">15%</text>
+  <text x="20" y="145" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">JavaScript</text>
+  <rect x="190" y="134" width="250" height="8" rx="4" fill="#21262D" />
+  <rect x="190" y="134" width="15" height="8" rx="4" fill="#0A66C2" />
+  <text x="450" y="145" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">6%</text>
+  <text x="20" y="169" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">HTML</text>
+  <rect x="190" y="158" width="250" height="8" rx="4" fill="#21262D" />
+  <rect x="190" y="158" width="5" height="8" rx="4" fill="#D97757" />
+  <text x="450" y="169" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">2%</text>
+  <text x="20" y="193" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">CSS</text>
+  <rect x="190" y="182" width="250" height="8" rx="4" fill="#21262D" />
+  <rect x="190" y="182" width="5" height="8" rx="4" fill="#7C6FE0" />
+  <text x="450" y="193" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">2%</text>
+  <text x="20" y="214" font-family="IBM Plex Mono, monospace" font-size="10" fill="#8B949E">Live snapshot · Dec 01, 2026</text>
 </svg>
