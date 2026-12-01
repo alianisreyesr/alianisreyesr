@@ -19,6 +19,25 @@
 
 </div>
 
+### Start here — 30-second guided tour
+
+<table width="100%">
+  <tr>
+    <td width="33%" valign="top">
+      <b>1. Explore Visually (Best First Click)</b><br/>
+      Open the <a href="https://alianisreyesr.github.io/"><b>Live Portfolio Hub →</b></a> to filter all 10 live systems by domain (GxP, AI, Data) and launch any demo in one click.
+    </td>
+    <td width="33%" valign="top">
+      <b>2. Test Live Full-Stack Apps</b><br/>
+      Jump straight into any of the <b>5 Vercel + Render</b> apps (<a href="https://quality-deviation-risk-monitor.vercel.app/">QDRM</a> · <a href="https://gxp-change-control.vercel.app/">Change Control</a> · <a href="https://csv-evidence-tracker.vercel.app/">CSV</a> · <a href="https://csa-assurance-planner.vercel.app/">CSA</a> · <a href="https://ai-security-analyst.vercel.app/">SecOps</a>).
+    </td>
+    <td width="33%" valign="top">
+      <b>3. Review Code &amp; Quality Gates</b><br/>
+      Start with the <a href="#flagship-projects"><b>3 Flagship Systems ↓</b></a> — each includes CI, CodeQL SAST, <code>CASE_STUDY.md</code>, and protected <code>main</code> rulesets.
+    </td>
+  </tr>
+</table>
+
 ## Engineering focus
 
 I turn operational requirements into tested software: Python and SQL pipelines, FastAPI services, React interfaces, explainable decision support, and traceable workflows. This profile is where I publish the systems behind that work and the engineering notes that come out of building them: data-quality gates, risk-based validation, and measurable AI evaluation.
