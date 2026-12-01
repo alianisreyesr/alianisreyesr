@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alianis-reyes-reyes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/alianisreyesr?tab=repositories"><img src="https://img.shields.io/badge/Repositories-12192f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/users/alianisreyesr/projects/3"><img src="https://img.shields.io/badge/Portfolio_Roadmap-2E7D32?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Project Roadmap" /></a>
   <a href="https://poplme.co/hash/aJvjFE0Z/1/es"><img src="https://img.shields.io/badge/Digital_Portfolio-2aa8ad?style=for-the-badge&logo=linktree&logoColor=white" alt="Portfolio" /></a>
 </p>
 
@@ -49,39 +50,45 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M12 3l10 18H2z"/><path d="M12 10v4"/><circle cx="12" cy="17.5" r="0.6" fill="#2E7D32"/></svg> <a href="https://github.com/alianisreyesr/quality-deviation-risk-monitor">Quality Deviation Risk Monitor</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square" alt="Status Active" />
+          <img src="https://img.shields.io/badge/Release-v1.5.0-2E7D32?style=flat-square" alt="Release v1.5.0" />
           <img src="https://github.com/alianisreyesr/quality-deviation-risk-monitor/actions/workflows/ci.yml/badge.svg" alt="CI status" />
         </p>
       </div>
       <p><b>Proves:</b> full-stack risk analytics and production-minded backend design. Explainable scoring, CAPA workflows, append-only audit trail, and data-quality diagnostics.</p>
-      <p><b>Architecture:</b> Python · FastAPI · React · SQLite · Docker</p>
+      <p><b>Architecture:</b> Python · FastAPI · React · SQLite · Render · Vercel</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/quality-deviation-risk-monitor"><b>View repository →</b></a>
+        <a href="https://quality-deviation-risk-monitor.vercel.app/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/quality-deviation-risk-monitor"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="12" r="2.5"/><path d="M6 8.5V15.5"/><path d="M8.2 7.2c3.5 1 6.8 2.7 7.6 4.8"/></svg> <a href="https://github.com/alianisreyesr/gxp-change-control">GxP Change Control</a></h3>
         <p>
-          <img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square" alt="Status Active" />
+          <img src="https://img.shields.io/badge/Release-v1.0.0-2E7D32?style=flat-square" alt="Release v1.0.0" />
           <img src="https://github.com/alianisreyesr/gxp-change-control/actions/workflows/ci.yml/badge.svg" alt="CI status" />
         </p>
       </div>
       <p><b>Proves:</b> secure workflow and validation engineering. Controlled transitions, role-aware approvals, JSON Schema, and immutable UTC activity history.</p>
       <p><b>Architecture:</b> FastAPI · React · TypeScript · SQLite · Docker</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/gxp-change-control"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/gxp-change-control/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/gxp-change-control"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="4" y="3" width="12" height="16" rx="1.5"/><path d="M7 8h6"/><path d="M7 11.5h6"/><path d="M7 15h3"/><circle cx="18" cy="17" r="3.4"/><path d="M20.4 19.4L22 21"/></svg> <a href="https://github.com/alianisreyesr/ai-document-intelligence-evaluator">AI Document Intelligence Evaluator</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square" alt="Status Active" /></p>
+        <p>
+          <img src="https://img.shields.io/badge/Release-v0.1.0-2E7D32?style=flat-square" alt="Release v0.1.0" />
+          <img src="https://github.com/alianisreyesr/ai-document-intelligence-evaluator/actions/workflows/ci.yml/badge.svg" alt="CI status" />
+        </p>
       </div>
       <p><b>Proves:</b> AI evaluation beyond a demo chatbot. Citation validity, retrieval recall@k, MRR, groundedness, golden datasets, latency and cost.</p>
-      <p><b>Architecture:</b> Python · FastAPI · LLM Evaluation · RAG</p>
+      <p><b>Architecture:</b> Python · FastAPI · Streamlit · LLM Evaluation · RAG</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/ai-document-intelligence-evaluator"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/ai-document-intelligence-evaluator/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/ai-document-intelligence-evaluator"><b>Repository</b></a>
       </div>
     </td>
   </tr>
@@ -98,34 +105,37 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4V3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1"/><path d="M9 12l2 2 4-4"/></svg> <a href="https://github.com/alianisreyesr/csv-evidence-tracker">CSV Evidence Tracker</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Live-2E7D32?style=flat-square" alt="Status Live" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v1.1.0-2E7D32?style=flat-square" alt="Release v1.1.0" /></p>
       </div>
       <p>Computer System Validation tracking with Requirements Traceability Matrices, IQ/OQ/PQ execution patterns, deviation logs, and a 21 CFR Part 11-aligned audit trail.</p>
       <p><b>Stack:</b> FastAPI · React · SQLite · Docker · Nginx</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/csv-evidence-tracker"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/csv-evidence-tracker/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/csv-evidence-tracker"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><rect x="2" y="9" width="6" height="6" rx="1.5"/><rect x="16" y="9" width="6" height="6" rx="1.5"/><path d="M8 12h4"/><path d="M12 12v-4a2 2 0 0 1 2-2h2"/><path d="M12 12v4a2 2 0 0 0 2 2h2"/></svg> <a href="https://github.com/alianisreyesr/gxp-batch-data-pipeline">GxP Batch Data Pipeline</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square" alt="Status Active" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v1.0.0-2E7D32?style=flat-square" alt="Release v1.0.0" /></p>
       </div>
       <p>Synthetic pharmaceutical batch-manufacturing pipeline with DuckDB, dbt, SQL quality gates, and GxP process telemetry for decision-ready evidence.</p>
       <p><b>Stack:</b> Python · SQL · DuckDB · dbt · ETL</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/gxp-batch-data-pipeline"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/gxp-batch-data-pipeline/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/gxp-batch-data-pipeline"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A66C2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M12 2l8 3.5v6c0 5-3.5 8.5-8 10.5-4.5-2-8-5.5-8-10.5v-6z"/><path d="M9 12l2 2 4-4.5"/></svg> <a href="https://github.com/alianisreyesr/csa-assurance-planner">CSA Assurance Planner</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-0A66C2?style=flat-square" alt="Status Active" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v1.0.0-0A66C2?style=flat-square" alt="Release v1.0.0" /></p>
       </div>
       <p>Risk-based Computer Software Assurance planning system aligned with FDA CSA guidance, risk classification, and unscripted testing strategies.</p>
-      <p><b>Stack:</b> Python · FastAPI · React · Structured assurance workflows</p>
+      <p><b>Stack:</b> Python · FastAPI · React · SQLite · Docker</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/csa-assurance-planner"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/csa-assurance-planner/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/csa-assurance-planner"><b>Repository</b></a>
       </div>
     </td>
   </tr>
@@ -133,34 +143,37 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A66C2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M3 5.5A1.5 1.5 0 0 1 4.5 4H9l2 2.5h8.5A1.5 1.5 0 0 1 21 8v9.5A1.5 1.5 0 0 1 19.5 19h-15A1.5 1.5 0 0 1 3 17.5z"/><circle cx="13" cy="13" r="2.4"/><path d="M15 15l2.2 2.2"/></svg> <a href="https://github.com/alianisreyesr/data-integrity-case-file">Data Integrity Case File</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-0A66C2?style=flat-square" alt="Status Active" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v1.0.0-0A66C2?style=flat-square" alt="Release v1.0.0" /></p>
       </div>
-      <p>ALCOA+ investigation workspace and evidence ledger for deviation root-cause analysis, audit trail review, and CAPA readiness.</p>
-      <p><b>Stack:</b> FastAPI · SQLite · Audit trail evidence ledger</p>
+      <p>ALCOA+ investigation workspace and evidence ledger for deviation root-cause analysis, audit trail review, local AI triage, and CAPA readiness.</p>
+      <p><b>Stack:</b> FastAPI · React · SQLite · Ollama · Docker</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/data-integrity-case-file"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/data-integrity-case-file/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/data-integrity-case-file"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M4 20V10"/><path d="M12 20V4"/><path d="M20 20v-7"/><path d="M2 20h20"/></svg> <a href="https://github.com/alianisreyesr/retail-operations-data-platform">Retail Operations Data Platform</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square" alt="Status Active" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v0.1.0-2E7D32?style=flat-square" alt="Release v0.1.0" /></p>
       </div>
       <p>Analytics engineering pipeline with DuckDB, tested quality gates, dimensional metrics, and decision-ready inventory evidence.</p>
-      <p><b>Stack:</b> Python · DuckDB · SQL · Analytics Engineering</p>
+      <p><b>Stack:</b> Python · DuckDB · SQL · Streamlit</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/retail-operations-data-platform"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/retail-operations-data-platform/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/retail-operations-data-platform"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M4 20V10"/><path d="M12 20V4"/><path d="M20 20v-7"/><path d="M2 20h20"/></svg> <a href="https://github.com/alianisreyesr/service-operations-command-center">Service Operations Command Center</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-2E7D32?style=flat-square" alt="Status Active" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v0.1.0-2E7D32?style=flat-square" alt="Release v0.1.0" /></p>
       </div>
       <p>Service operations API for incident intake, severity-based SLA targets, controlled status transitions, owner assignment, and audit events, with a Streamlit command-center dashboard (synthetic data).</p>
       <p><b>Stack:</b> Python · FastAPI · Streamlit · Docker</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/service-operations-command-center"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/service-operations-command-center/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/service-operations-command-center"><b>Repository</b></a>
       </div>
     </td>
   </tr>
@@ -168,12 +181,13 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
     <td width="33%" valign="top">
       <div align="center">
         <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A66C2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M12 2l8 3.5v6c0 5-3.5 8.5-8 10.5-4.5-2-8-5.5-8-10.5v-6z"/><path d="M9 12l2 2 4-4.5"/></svg> <a href="https://github.com/alianisreyesr/ai-security-analyst">AI Security Analyst</a></h3>
-        <p><img src="https://img.shields.io/badge/Status-Active-0A66C2?style=flat-square" alt="Status Active" /></p>
+        <p><img src="https://img.shields.io/badge/Release-v1.0.0-0A66C2?style=flat-square" alt="Release v1.0.0" /></p>
       </div>
-      <p>Security operations platform (v1.0.0) that ingests JSON, CSV, auth, web and firewall logs, applies deterministic detection and explainable 0–100 risk scoring with MITRE ATT&amp;CK mapping, and uses AI only for bounded, validated analyst summaries.</p>
-      <p><b>Stack:</b> Python · FastAPI · React · PostgreSQL · Docker</p>
+      <p>Security operations platform that ingests JSON, CSV, auth, web and firewall logs, applies deterministic detection and explainable 0–100 risk scoring with MITRE ATT&amp;CK mapping, and uses AI only for bounded, validated analyst summaries.</p>
+      <p><b>Stack:</b> Python · FastAPI · React 19 · PostgreSQL · Docker</p>
       <div align="center">
-        <a href="https://github.com/alianisreyesr/ai-security-analyst"><b>View repository →</b></a>
+        <a href="https://alianisreyesr.github.io/ai-security-analyst/"><b>Live Demo →</b></a> ·
+        <a href="https://github.com/alianisreyesr/ai-security-analyst"><b>Repository</b></a>
       </div>
     </td>
     <td width="33%" valign="top"></td>
