@@ -275,39 +275,48 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
 
 ## Technology
 
-<div align="center">
-
-**Data engineering**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-
-**Software engineering &amp; APIs**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Cloud, containers &amp; CI/CD**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-**Regulated quality &amp; compliance**
-
-![GAMP 5](https://img.shields.io/badge/GAMP_5-CSV-2E7D32?style=flat-square)
-![21 CFR Part 11](https://img.shields.io/badge/21_CFR-Part_11_%2F_820-2E7D32?style=flat-square)
-![ALCOA+](https://img.shields.io/badge/ALCOA%2B-Data_Integrity-2E7D32?style=flat-square)
-![CAPA](https://img.shields.io/badge/Deviation_%26_CAPA-2E7D32?style=flat-square)
-![Change Control](https://img.shields.io/badge/Change_Control-2E7D32?style=flat-square)
-
-</div>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h4>Data Engineering &amp; Analytics</h4>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB" />
+      <img src="https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white" alt="dbt" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h4>Full-Stack APIs &amp; Interfaces</h4>
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+      <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+      <img src="https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white" alt="Pydantic" />
+      <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h4>Cloud, Containers &amp; DevSecOps</h4>
+      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+      <img src="https://img.shields.io/badge/GitHub_Pages-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/CodeQL_SAST-2E7D32?style=flat-square&logo=github&logoColor=white" alt="CodeQL" />
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h4>Regulated Quality &amp; AI Assurance</h4>
+      <img src="https://img.shields.io/badge/GAMP_5-CSV_%2F_CSA-2E7D32?style=flat-square" alt="GAMP 5" />
+      <img src="https://img.shields.io/badge/21_CFR-Part_11_%2F_820-2E7D32?style=flat-square" alt="21 CFR Part 11" />
+      <img src="https://img.shields.io/badge/ALCOA%2B-Data_Integrity-2E7D32?style=flat-square" alt="ALCOA+" />
+      <img src="https://img.shields.io/badge/Deviation_%26_CAPA-2E7D32?style=flat-square" alt="CAPA" />
+      <img src="https://img.shields.io/badge/RAG_Evaluation-2aa8ad?style=flat-square" alt="RAG Eval" />
+      <img src="https://img.shields.io/badge/MITRE_ATT%26CK-0A66C2?style=flat-square" alt="MITRE ATT&CK" />
+    </td>
+  </tr>
+</table>
 
 <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/section-divider.svg" width="100%" height="26" alt="" />
 
