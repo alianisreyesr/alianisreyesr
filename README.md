@@ -28,7 +28,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
 <table>
   <tr>
     <td align="center" width="25%"><h3>10 / 5</h3><sub>10 live demos · 5 full-stack (Vercel + Render)</sub></td>
-    <td align="center" width="25%"><h3>CI/CD</h3><sub>GitHub Actions · CodeQL · Docker</sub></td>
+    <td align="center" width="25%"><h3>10 / 10</h3><sub>Protected main · CI · CodeQL · Secret scan</sub></td>
     <td align="center" width="25%"><h3>Full-Stack</h3><sub>FastAPI · React · TypeScript</sub></td>
     <td align="center" width="25%"><h3>GxP &amp; AI</h3><sub>Regulated systems &amp; AI evaluation</sub></td>
   </tr>
@@ -42,6 +42,15 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
 <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/section-divider.svg" width="100%" height="26" alt="" />
 
 ## Flagship projects
+
+<p align="center">
+  <a href="https://alianisreyesr.github.io/"><img src="https://img.shields.io/badge/Interactive_Hub-All_10_Systems-0284c7?style=flat-square&logo=githubpages&logoColor=white" alt="Interactive Hub" /></a>
+  <a href="https://quality-deviation-risk-monitor.vercel.app/"><img src="https://img.shields.io/badge/QDRM-Vercel_%2B_Render-2E7D32?style=flat-square&logo=vercel&logoColor=white" alt="Quality Deviation Risk Monitor Live" /></a>
+  <a href="https://gxp-change-control.vercel.app/"><img src="https://img.shields.io/badge/Change_Control-Vercel_%2B_Render-2E7D32?style=flat-square&logo=vercel&logoColor=white" alt="GxP Change Control Live" /></a>
+  <a href="https://csv-evidence-tracker.vercel.app/"><img src="https://img.shields.io/badge/CSV_Tracker-Vercel_%2B_Render-0A66C2?style=flat-square&logo=vercel&logoColor=white" alt="CSV Evidence Tracker Live" /></a>
+  <a href="https://csa-assurance-planner.vercel.app/"><img src="https://img.shields.io/badge/CSA_Planner-Vercel_%2B_Render-0A66C2?style=flat-square&logo=vercel&logoColor=white" alt="CSA Assurance Planner Live" /></a>
+  <a href="https://ai-security-analyst.vercel.app/"><img src="https://img.shields.io/badge/AI_SecOps-Vercel_%2B_Render-2aa8ad?style=flat-square&logo=vercel&logoColor=white" alt="AI Security Analyst Live" /></a>
+</p>
 
 <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/architecture-pattern.svg" width="100%" alt="Shared architecture pattern: React interface calls a FastAPI service, which writes to SQLite/DuckDB and an append-only audit trail, gated by CI" />
 
