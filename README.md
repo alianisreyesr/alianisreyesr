@@ -73,7 +73,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
       <p><b>Proves:</b> secure workflow and validation engineering. Controlled transitions, role-aware approvals, JSON Schema, and immutable UTC activity history.</p>
       <p><b>Architecture:</b> FastAPI · React · TypeScript · SQLite · Docker</p>
       <div align="center">
-        <a href="https://alianisreyesr.github.io/gxp-change-control/"><b>Live Demo →</b></a> ·
+        <a href="https://gxp-change-control.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/gxp-change-control"><b>Repository</b></a>
       </div>
     </td>
@@ -111,7 +111,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
       <p>Computer System Validation tracking with Requirements Traceability Matrices, IQ/OQ/PQ execution patterns, deviation logs, and a 21 CFR Part 11-aligned audit trail.</p>
       <p><b>Stack:</b> FastAPI · React · SQLite · Docker · Nginx</p>
       <div align="center">
-        <a href="https://alianisreyesr.github.io/csv-evidence-tracker/"><b>Live Demo →</b></a> ·
+        <a href="https://csv-evidence-tracker.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/csv-evidence-tracker"><b>Repository</b></a>
       </div>
     </td>
@@ -135,7 +135,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
       <p>Risk-based Computer Software Assurance planning system aligned with FDA CSA guidance, risk classification, and unscripted testing strategies.</p>
       <p><b>Stack:</b> Python · FastAPI · React · SQLite · Docker</p>
       <div align="center">
-        <a href="https://alianisreyesr.github.io/csa-assurance-planner/"><b>Live Demo →</b></a> ·
+        <a href="https://csa-assurance-planner.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/csa-assurance-planner"><b>Repository</b></a>
       </div>
     </td>
@@ -187,7 +187,7 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
       <p>Security operations platform that ingests JSON, CSV, auth, web and firewall logs, applies deterministic detection and explainable 0–100 risk scoring with MITRE ATT&amp;CK mapping, and uses AI only for bounded, validated analyst summaries.</p>
       <p><b>Stack:</b> Python · FastAPI · React 19 · PostgreSQL · Docker</p>
       <div align="center">
-        <a href="https://alianisreyesr.github.io/ai-security-analyst/"><b>Live Demo →</b></a> ·
+        <a href="https://ai-security-analyst.vercel.app/"><b>Live Demo →</b></a> ·
         <a href="https://github.com/alianisreyesr/ai-security-analyst"><b>Repository</b></a>
       </div>
     </td>
