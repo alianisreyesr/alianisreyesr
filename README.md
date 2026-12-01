@@ -35,9 +35,13 @@ I turn operational requirements into tested software: Python and SQL pipelines, 
 </table>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/stats-card.svg" alt="Live GitHub stats for @alianisreyesr — public repos, portfolio systems, followers, and language footprint" />
+  <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/stats-card.svg" height="195" alt="Live GitHub stats for @alianisreyesr — public repos, portfolio systems, followers, and language footprint" />
+  <img src="https://streak-stats.demolab.com/?user=alianisreyesr&background=0d1117&border=30363d&stroke=30363d&ring=2E7D32&fire=2aa8ad&currStreakLabel=2aa8ad&sideNums=f0f6fc&currStreakNum=f0f6fc&dates=8b949e&sideLabels=8b949e" height="195" alt="GitHub Streak for @alianisreyesr" />
 </p>
-<p align="center"><sub>Regenerated weekly straight from the GitHub API by <a href="scripts/generate_stats_card.py"><code>scripts/generate_stats_card.py</code></a></sub></p>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alianisreyesr&theme=github_dark" width="88%" alt="GitHub Profile Summary for @alianisreyesr" />
+</p>
+<p align="center"><sub>Stats card regenerated weekly from the GitHub API by <a href="scripts/generate_stats_card.py"><code>scripts/generate_stats_card.py</code></a></sub></p>
 
 <img src="https://raw.githubusercontent.com/alianisreyesr/alianisreyesr/main/assets/section-divider.svg" width="100%" height="26" alt="" />
 
