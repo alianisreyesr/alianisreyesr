@@ -6,7 +6,7 @@
   <text x="20" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">PUBLIC REPOS</text>
   <text x="170" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">12</text>
   <text x="170" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">PORTFOLIO SYSTEMS</text>
-  <text x="320" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">1</text>
+  <text x="320" y="42" font-family="IBM Plex Sans, sans-serif" font-size="22" font-weight="700" fill="#F0F6FC">2</text>
   <text x="320" y="58" font-family="IBM Plex Mono, monospace" font-size="10" letter-spacing="0.05em" fill="#8B949E">FOLLOWERS</text>
   
   <text x="20" y="97" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">Python</text>
@@ -29,5 +29,5 @@
   <rect x="190" y="182" width="250" height="8" rx="4" fill="#21262D" />
   <rect x="190" y="182" width="5" height="8" rx="4" fill="#7C6FE0" />
   <text x="450" y="193" font-family="IBM Plex Mono, monospace" font-size="12" fill="#C9D1D9">2%</text>
-  <text x="20" y="214" font-family="IBM Plex Mono, monospace" font-size="10" fill="#8B949E">Live snapshot · Dec 15, 2026</text>
+  <text x="20" y="214" font-family="IBM Plex Mono, monospace" font-size="10" fill="#8B949E">Live snapshot · Dec 21, 2026</text>
 </svg>
